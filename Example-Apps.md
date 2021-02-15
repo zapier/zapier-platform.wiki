@@ -13,65 +13,65 @@ You can use them like this:
 
 ### Comprehensive Apps
 
-https://github.com/zapier/zapier-platform-example-app-minimal - A minimal Zapier App
+https://github.com/zapier/zapier-platform/tree/master/example-apps/minimal - A minimal Zapier App
 
-https://github.com/zapier/zapier-platform-example-app-onedrive - A copy of the OneDrive Zapier App
+https://github.com/zapier/zapier-platform/tree/master/example-apps/onedrive - A copy of the OneDrive Zapier App
 
 ### Resource Example App
 
-https://github.com/zapier/zapier-platform-example-app-resource - `zapier init . --template=resource`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/resource - `zapier init . --template=resource`
 
 ### Trigger Example App
 
-https://github.com/zapier/zapier-platform-example-app-trigger - `zapier init . --template=trigger`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/trigger - `zapier init . --template=trigger`
 
 ### Search Example App
 
-https://github.com/zapier/zapier-platform-example-app-search - `zapier init . --template=search`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/search - `zapier init . --template=search`
 
 ### Create Example App
 
-https://github.com/zapier/zapier-platform-example-app-create - `zapier init . --template=create`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/create - `zapier init . --template=create`
 
 ### Dynamic Dropdown Example App
 
-https://github.com/zapier/zapier-platform-example-app-dynamic-dropdown
+https://github.com/zapier/zapier-platform/tree/master/example-apps/dynamic-dropdown
 
 ### Middleware Example App
 
-https://github.com/zapier/zapier-platform-example-app-middleware - `zapier init . --template=middleware`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/middleware - `zapier init . --template=middleware`
 
 ### Basic Auth Example App
 
-https://github.com/zapier/zapier-platform-example-app-basic-auth - `zapier init . --template=basic-auth`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/basic-auth - `zapier init . --template=basic-auth`
 
 ### Digest Auth Example App
 
-https://github.com/zapier/zapier-platform-example-app-digest-auth - `zapier init . --template=digest-auth`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/digest-auth - `zapier init . --template=digest-auth`
 
 ### Custom Auth Example App
 
-https://github.com/zapier/zapier-platform-example-app-custom-auth - `zapier init . --template=custom-auth`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/custom-auth - `zapier init . --template=custom-auth`
 
 ### OAuth2 Example App
 
-https://github.com/zapier/zapier-platform-example-app-oauth2 - `zapier init . --template=oauth2`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/oauth2 - `zapier init . --template=oauth2`
 
 ### Session Auth Example App
 
-https://github.com/zapier/zapier-platform-example-app-session-auth - `zapier init . --template=session-auth`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/session-auth - `zapier init . --template=session-auth`
 
 ### Babel Example App
 
-https://github.com/zapier/zapier-platform-example-app-babel - `zapier init . --template=babel`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/babel - `zapier init . --template=babel`
 
 ### REST Hooks Example App
 
-https://github.com/zapier/zapier-platform-example-app-rest-hooks - `zapier init . --template=rest-hooks`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/rest-hooks - `zapier init . --template=rest-hooks`
 
 ### Files Example App
 
-https://github.com/zapier/zapier-platform-example-app-files - `zapier init . --template=files`
+https://github.com/zapier/zapier-platform/tree/master/example-apps/files - `zapier init . --template=files`
 
 ---
 
