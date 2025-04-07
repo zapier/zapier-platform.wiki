@@ -8,3 +8,6 @@ To find your authentication (aka an "app connection") ID, follow these steps:
 Video:
 
 https://github.com/user-attachments/assets/e59400bc-8ac1-47d3-84cf-44b34c1c49b3
+
+> [!NOTE] 
+> This page is created for [`zapier invoke --help`](https://github.com/zapier/zapier-platform/blob/main/packages/cli/docs/cli.md#invoke). It's also available through this short link: https://zpr.io/z8SjFTdnTFZ2.
